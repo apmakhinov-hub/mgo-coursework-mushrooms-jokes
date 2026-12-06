@@ -11,8 +11,8 @@ import matplotlib
 matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 
-DATA_DIR = r"C:\Users\apmak\AppData\Local\Temp\opencode\jokes_clean"
-OUT = r"C:\Users\apmak\AppData\Local\Temp\opencode\jokes_out"
+DATA_DIR = r"C:\work\jokes_clean"
+OUT = r"C:\work\jokes_out"
 os.makedirs(OUT, exist_ok=True)
 
 MAX_LEN = 80
