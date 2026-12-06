@@ -1,8 +1,8 @@
 import json, re, os, random, hashlib
 from collections import Counter
 
-RAW = r"C:\Users\apmak\AppData\Local\Temp\opencode\jokes_raw.json"
-OUT = r"C:\Users\apmak\AppData\Local\Temp\opencode\jokes_clean"
+RAW = r"C:\work\jokes_raw.json"
+OUT = r"C:\work\jokes_clean"
 os.makedirs(OUT, exist_ok=True)
 
 with open(RAW, encoding="utf-8") as f:
