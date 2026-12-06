@@ -6,7 +6,7 @@ from datasets import load_dataset
 from transformers import (AutoTokenizer, AutoModelForCausalLM, DataCollatorForLanguageModeling,
                           Trainer, TrainingArguments)
 
-BASE = r"C:\Users\apmak\AppData\Local\Temp\opencode"
+BASE = r"C:\work"
 DATA = os.path.join(BASE, "jokes_clean")
 OUT = os.path.join(BASE, "rugpt_out")
 os.makedirs(OUT, exist_ok=True)
