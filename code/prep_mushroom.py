@@ -2,8 +2,8 @@ import pandas as pd, os, io, csv, json, hashlib
 from PIL import Image, ImageOps
 import numpy as np
 
-SRC = r"C:\Users\apmak\AppData\Local\Temp\opencode\mushroom_ds"
-OUT = r"C:\Users\apmak\AppData\Local\Temp\opencode\mushroom_dataset"
+SRC = r"C:\work\mushroom_ds"
+OUT = r"C:\work\mushroom_dataset"
 IMG_SIZE = 224
 JPEG_Q = 82
 
