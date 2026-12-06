@@ -62,8 +62,10 @@ def build_model(name, num_classes, augmentation):
         preprocess = applications.mobilenet_v2.preprocess_input
     elif name == "EfficientNetB0":
         base = applications.EfficientNetB0(input_shape=(IMG_SIZE, IMG_SIZE, 3), include_top=False,
-                                           weights="imagenet", include_preprocessing=False)
-        preprocess = applications.efficientnet.preprocess_input
+                                           weights="imagenet")
+        # EfficientNetB0 в Keras 3 уже содержит Rescaling и Normalization,
+        # поэтому дополнительная предобработка не требуется.
+        preprocess = None
     elif name == "VGG16":
         base = applications.VGG16(input_shape=(IMG_SIZE, IMG_SIZE, 3), include_top=False, weights="imagenet")
         preprocess = applications.vgg16.preprocess_input
@@ -73,7 +75,8 @@ def build_model(name, num_classes, augmentation):
     base.trainable = False
     inputs = layers.Input(shape=(IMG_SIZE, IMG_SIZE, 3), name="image")
     x = augmentation(inputs)
-    x = layers.Lambda(preprocess, name="preprocess")(x)
+    if preprocess is not None:
+        x = layers.Lambda(preprocess, name="preprocess")(x)
     x = base(x, training=False)
     x = layers.GlobalAveragePooling2D(name="gap")(x)
     x = layers.Dropout(0.25, name="dropout")(x)

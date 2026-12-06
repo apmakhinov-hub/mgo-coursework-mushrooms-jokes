@@ -1,0 +1,26 @@
+[
+  {
+    "model": "gemma3:1b",
+    "llm_1": 4,
+    "llm_2": 5,
+    "sci_1": 5,
+    "sci_2": 5,
+    "sum": 19
+  },
+  {
+    "model": "qwen3:1.7b",
+    "llm_1": 4,
+    "llm_2": 4,
+    "sci_1": 4,
+    "sci_2": 3,
+    "sum": 15
+  },
+  {
+    "model": "deepseek-r1:1.5b",
+    "llm_1": 1,
+    "llm_2": 1,
+    "sci_1": 1,
+    "sci_2": 1,
+    "sum": 4
+  }
+]

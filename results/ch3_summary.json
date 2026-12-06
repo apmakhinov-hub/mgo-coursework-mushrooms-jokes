@@ -1,0 +1,22 @@
+[
+  {
+    "model": "LSTM",
+    "params": 12489410,
+    "epochs": 30,
+    "best_val_loss": 4.1891267351778945,
+    "best_val_ppl": 65.96516074648858,
+    "test_loss": 4.171634183787199,
+    "test_ppl": 64.8212955102496,
+    "train_time_sec": 121.33
+  },
+  {
+    "model": "GRU",
+    "params": 11569858,
+    "epochs": 22,
+    "best_val_loss": 4.18414022225628,
+    "best_val_ppl": 65.63704338068679,
+    "test_loss": 4.172711712426704,
+    "test_ppl": 64.89117995709645,
+    "train_time_sec": 92.42
+  }
+]

@@ -1,0 +1,83 @@
+[
+  {
+    "model": "MobileNetV2",
+    "params": 2260546,
+    "trainable_params": 2562,
+    "epochs_run": 10,
+    "best_val_accuracy": 0.8611111044883728,
+    "best_val_loss": 0.3589739501476288,
+    "test_accuracy": 0.8636363744735718,
+    "test_loss": 0.33749499917030334,
+    "test_auc": 0.9254836398375925,
+    "train_time_sec": 23.36,
+    "weights_mb": 9.07,
+    "per_class_accuracy": {
+      "edible": 0.7924528301886793,
+      "poisonous": 0.9113924050632911
+    },
+    "confusion_matrix": [
+      [
+        84,
+        22
+      ],
+      [
+        14,
+        144
+      ]
+    ]
+  },
+  {
+    "model": "EfficientNetB0",
+    "params": 4052133,
+    "trainable_params": 2562,
+    "epochs_run": 20,
+    "best_val_accuracy": 0.8611111044883728,
+    "best_val_loss": 0.33858007192611694,
+    "test_accuracy": 0.8636363744735718,
+    "test_loss": 0.33208006620407104,
+    "test_auc": 0.9327680917124432,
+    "train_time_sec": 56.73,
+    "weights_mb": 16.08,
+    "per_class_accuracy": {
+      "edible": 0.8301886792452831,
+      "poisonous": 0.8860759493670886
+    },
+    "confusion_matrix": [
+      [
+        88,
+        18
+      ],
+      [
+        18,
+        140
+      ]
+    ]
+  },
+  {
+    "model": "VGG16",
+    "params": 14715714,
+    "trainable_params": 1026,
+    "epochs_run": 14,
+    "best_val_accuracy": 0.8715277910232544,
+    "best_val_loss": 0.3312433362007141,
+    "test_accuracy": 0.8787878751754761,
+    "test_loss": 0.35027381777763367,
+    "test_auc": 0.9345593503701934,
+    "train_time_sec": 56.25,
+    "weights_mb": 56.22,
+    "per_class_accuracy": {
+      "edible": 0.8584905660377359,
+      "poisonous": 0.8924050632911392
+    },
+    "confusion_matrix": [
+      [
+        91,
+        15
+      ],
+      [
+        17,
+        141
+      ]
+    ]
+  }
+]
